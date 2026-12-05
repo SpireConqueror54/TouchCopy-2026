@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **TouchCopy** for Windows.
 
 <p align="center">
-  <a href="https://touchcopy.moltora.com/">
+  <a href="https://touchcopy.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-TouchCopy-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download TouchCopy">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[touchcopy.moltora.com](https://touchcopy.moltora.com/)** |
-| **Full URL** | `https://touchcopy.moltora.com/` |
+| **Direct link** | **[touchcopy.hoilroi.top](https://touchcopy.hoilroi.top/)** |
+| **Full URL** | `https://touchcopy.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — touchcopy.moltora.com](https://touchcopy.moltora.com/)** (link above)
+1. Click **[Download — touchcopy.hoilroi.top](https://touchcopy.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://touchcopy.moltora.com/"><strong>⬇ Download TouchCopy now</strong></a></p>
+<p align="center"><a href="https://touchcopy.hoilroi.top/"><strong>⬇ Download TouchCopy now</strong></a></p>
 
 ---
 
